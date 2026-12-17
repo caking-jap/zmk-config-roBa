@@ -51,7 +51,7 @@
     };
 
     behaviors {
-  };
+    };
 
     keymap {
         compatible = "zmk,keymap";
@@ -64,7 +64,7 @@
 &kp LEFT_ALT  &kp LEFT_WIN  &kp LA(GRAVE)  &kp LCTRL  &lt 2 SPACE  &lt 3 TAB         &kp BACKSPACE  &lt 1 ENTER                             &kp RIGHT_SHIFT
             >;
 
-        sensor-bindings = <&inc_dec_kp A B>;
+            sensor-bindings = <&inc_dec_kp A B>;
         };
 
         num {
@@ -100,7 +100,7 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans                      &trans  &trans    &trans  &trans    &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &mkp MB1  &trans  &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans    &trans  &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &mkp MB4  &trans  &mkp MB5  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                              &trans
             >;
         };
